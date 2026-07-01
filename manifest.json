@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "AI Job Match & Application Assistant",
+  "version": "0.1.0",
+  "description": "Tailor credentials, analyze job match fit, and scrape job listings using your CV.",
+  "permissions": ["sidePanel", "storage", "activeTab", "scripting"],
+  "host_permissions": [
+    "https://www.linkedin.com/jobs/*",
+    "https://www.indeed.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "action": {}
+}
